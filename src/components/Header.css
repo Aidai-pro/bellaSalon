@@ -1,0 +1,39 @@
+
+.header {
+  padding: 24px 20px 12px;
+  border-bottom: 1px solid #f0eae4;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  color: #b1876b;
+  margin-bottom: 8px;
+}
+
+.subhead {
+  font-size: 14px;
+  color: #8b7a6e;
+}
+
+.nav-tabs {
+  display: flex;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.nav-tab {
+  font-size: 16px;
+  font-weight: 500;
+  color: #a28f82;
+  cursor: pointer;
+  padding-bottom: 8px;
+  border-bottom: 2px solid transparent;
+  transition: 0.2s;
+}
+
+.nav-tab.active {
+  color: #b1876b;
+  border-bottom-color: #b1876b;
+}

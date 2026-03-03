@@ -1,0 +1,56 @@
+
+.content {
+  padding: 20px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 400;
+  color: #4a3f39;
+  margin: 16px 0 8px;
+}
+
+.section-sub {
+  font-size: 14px;
+  color: #a28f82;
+  margin-bottom: 24px;
+}
+
+.record-item {
+  background: white;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid #f3ece6;
+}
+
+.service-name {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.master-small {
+  color: #b1876b;
+  font-weight: 500;
+  margin: 4px 0;
+}
+
+.datetime {
+  font-size: 14px;
+  color: #5f554e;
+  margin: 6px 0;
+}
+
+.phone {
+  font-size: 13px;
+  color: #a28f82;
+  border-top: 1px dashed #e1d5cc;
+  padding-top: 8px;
+  margin-top: 8px;
+}
+
+.empty-state {
+  color: #a28f82;
+  margin-top: 30px;
+  text-align: center;
+}
