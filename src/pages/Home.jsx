@@ -1,48 +1,15 @@
-// src/pages/Home.jsx
-import React, { useEffect, useState } from 'react';
-import MasterCard from '../components/MasterCard';
-import './Home.css';
+import { Link } from "react-router-dom";
+import "./Home.css";
 
 const Home = () => {
-  const [masters, setMasters] = useState([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    // Загружаем данные из data.json
-    fetch('/api/data.json')
-      .then(response => response.json())
-      .then(data => {
-        setMasters(data.masters);
-        setLoading(false);
-      })
-      .catch(error => {
-        console.error('Ошибка загрузки:', error);
-        setLoading(false);
-      });
-  }, []);
-
-  const handleBook = (master) => {
-    console.log('Запись к мастеру:', master);
-    // Здесь будет открытие модального окна
-  };
-
-  if (loading) {
-    return <div className="content loading">Загрузка...</div>;
-  }
-
   return (
-    <div className="content">
-      <div className="section-title">Наши мастера</div>
-      <div className="section-sub">
-        Команда профессионалов с многолетним опытом
+    <div className="container">
+      <h1 className="title">Cosmos Cinema</h1>
+      <p className="subtitle">Добро пожаловать в мир кино!</p>
+      <div className="buttonContainer">
+        <Link to="/register" className="link">Регистрация</Link>
+        <Link to="/login" className="linkGreen">Вход</Link>
       </div>
-      {masters.map(master => (
-        <MasterCard 
-          key={master.id} 
-          master={master} 
-          onBook={handleBook}
-        />
-      ))}
     </div>
   );
 };

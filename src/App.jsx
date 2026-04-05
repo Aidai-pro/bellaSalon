@@ -1,27 +1,20 @@
-// src/App.jsx
-import React, { useState } from 'react';
-import { Provider } from 'react-redux';
-import { store } from './app/store';
-import Header from './components/Header.jsx';
-import Footer from './components/Footer.jsx';
-import Home from './pages/Home.jsx';
-import MyAppointments from './pages/MyAppointments.jsx';
-import './App.css';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Provider } from "react-redux";
+import { store } from "./app/store";
+import Home from "./pages/Home.jsx";
+import Register from "./pages/Register.jsx";
+import Login from "./pages/Login.jsx";
 
 function App() {
-  const [activeTab, setActiveTab] = useState('masters');
-
   return (
     <Provider store={store}>
-      <div className="app">
-        <Header 
-          activeTab={activeTab}
-          onTabChange={setActiveTab}
-          showSubhead={activeTab === 'masters'}
-        />
-        {activeTab === 'masters' ? <Home /> : <MyAppointments />}
-        <Footer />
-      </div>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/register" element={<Register />} />
+          <Route path="/login" element={<Login />} />
+        </Routes>
+      </BrowserRouter>
     </Provider>
   );
 }
